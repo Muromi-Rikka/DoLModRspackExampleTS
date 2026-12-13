@@ -1,5 +1,7 @@
 # DoLModRspackExampleTS
 
+基于 TypeScript + Rspack 的 [Degrees of Lewdity](https://github.com/Eltirosto/Degrees-of-Lewdity) ModLoader Mod 开发模板：`pnpm install` 之后 `pnpm dev` 热更新调试，`pnpm build` 打包出可直接加载的 `mod.zip`。
+
 ## 运行
 
 ### 安装依赖
@@ -117,3 +119,11 @@ export const cryptoConfig = {
 ```
 
 根据注释进行配置即可
+
+## License
+
+MIT — 详见 [LICENSE](LICENSE)。
+
+## Links
+
+- [Issues](https://github.com/Muromi-Rikka/DoLModRspackExampleTS/issues)

@@ -3,6 +3,17 @@
   "type": "commonjs",
   "version": "1.0.0",
   "private": true,
+  "description": "TypeScript + Rspack starter for Degrees of Lewdity ModLoader mods.",
+  "author": {
+    "name": "Rikka",
+    "email": "admin@rikka.cc",
+    "url": "https://github.com/Muromi-Rikka"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muromi-Rikka/DoLModRspackExampleTS.git"
+  },
   "scripts": {
     "dev": "cross-env NODE_ENV=development rspack serve",
     "build": "cross-env NODE_ENV=production rspack build",
