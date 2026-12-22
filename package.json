@@ -23,7 +23,7 @@
   "dependencies": {
     "dayjs": "^1.11.23",
     "jquery": "^4.1.0",
-    "libsodium-wrappers-sumo": "^0.8.4",
+    "libsodium-wrappers-sumo": "^0.9.0",
     "lodash-es": "^4.18.1"
   },
   "devDependencies": {
